@@ -23,12 +23,12 @@ main,main>section,.wrap,.card,.site-footer{isolation:isolate}
 @keyframes mbmq{to{transform:translateX(-50%)}}
 .mqi{animation:mbmq 45s linear infinite}.mq:hover .mqi{animation-play-state:paused}
 .chambers .dd,.chambers svg{display:inline-block}
-.wrap:has(> .tori-photo){display:grid;grid-template-columns:minmax(0,1fr) 300px;column-gap:72px;align-items:center}
+.tori-wrap,.wrap:has(> .tori-photo){display:grid;grid-template-columns:minmax(0,1fr) 300px;column-gap:72px;align-items:center}
 .tori-strip{grid-column:1/-1;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:28px;align-items:start;margin-top:56px}
 .tori-signoff{grid-column:1/-1;text-align:center;margin-top:18px!important;rotate:-2deg}
 @media (max-width:560px){.tori-strip>div{margin-top:6px!important}.tori-strip>div:nth-child(odd){rotate:-2deg!important}.tori-strip>div:nth-child(even){rotate:2deg!important}}
 html,body{overflow-x:clip}
-@media (max-width:1000px){.wrap:has(> .tori-photo){grid-template-columns:1fr}.tori-photo{width:280px;margin:32px auto 0}.tori-strip{grid-template-columns:1fr 1fr}}
+@media (max-width:1000px){.tori-wrap,.wrap:has(> .tori-photo){grid-template-columns:1fr}.tori-photo{width:280px;margin:32px auto 0}.tori-strip{grid-template-columns:1fr 1fr}}
 @media (max-width:560px){.tori-strip{grid-template-columns:1fr}}
 @media (max-width:1180px){.hero .hd,.page-head .hd,.dark .hd{display:block!important;position:static!important;width:min(300px,78%)!important;height:auto!important;margin:28px auto 0}.page-head .hd{width:min(200px,55%)!important}.swim{width:64px!important}.swim svg{width:64px!important}}
 @supports (animation-timeline: scroll()){.hw.hwhead{animation:mbin linear both;animation-timeline:scroll(root);animation-range:0px 140px}}
