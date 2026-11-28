@@ -3,7 +3,7 @@
 .sb *,.dd *,.mg *,.hd *,.draw *{vector-effect:non-scaling-stroke;stroke-width:1.9px}
 .draw path:not([stroke-dasharray]),.draw circle:not([stroke-dasharray]),.draw ellipse,.draw rect:not([stroke-dasharray]){stroke-dasharray:1 0;animation:mbdraw 2.4s ease-out both}
 @keyframes mbdraw{from{stroke-dasharray:0 1;stroke-opacity:0}3%{stroke-opacity:1}to{stroke-dasharray:1 0;stroke-opacity:1}}
-@keyframes mbin{from{opacity:0;clip-path:inset(-40% 100% -40% -20%)}to{opacity:1;clip-path:inset(-40% -20% -40% -20%)}}
+@keyframes mbin{from{opacity:0;clip-path:inset(-30px 100% -30px -20px)}to{opacity:1;clip-path:inset(-30px -40px -30px -20px)}}
 @keyframes mbwig{0%,100%{transform:rotate(0)}30%{transform:rotate(-6deg)}70%{transform:rotate(6deg)}}
 @keyframes mbbob{0%,100%{transform:translateY(0) rotate(-2deg)}50%{transform:translateY(-10px) rotate(2deg)}}
 @keyframes mbtide{to{transform:translateX(-120px)}}
@@ -31,7 +31,7 @@ html,body{overflow-x:clip}
 @media (max-width:1000px){.tori-wrap,.wrap:has(> .tori-photo){grid-template-columns:1fr}.tori-photo{width:280px;margin:32px auto 0}.tori-strip{grid-template-columns:1fr 1fr}}
 @media (max-width:560px){.tori-strip{grid-template-columns:1fr}}
 @media (max-width:1180px){.hero .hd,.page-head .hd,.dark .hd{display:block!important;position:static!important;width:min(300px,78%)!important;height:auto!important;margin:28px auto 0}.page-head .hd{width:min(200px,55%)!important}.swim{width:64px!important}.swim svg{width:64px!important}}
-@supports (animation-timeline: scroll()){.hw.hwhead{animation:mbin linear both;animation-timeline:scroll(root);animation-range:0px 140px}}
+@supports (animation-timeline: scroll()){.hw.hwhead{animation:mbin linear both;animation-timeline:scroll(root);animation-range:0px 24px}}
 
 .stk{filter:drop-shadow(2px 0 0 #fff) drop-shadow(-2px 0 0 #fff) drop-shadow(0 2px 0 #fff) drop-shadow(0 -2px 0 #fff) drop-shadow(2px 4px 3px rgba(10,26,47,.18))}
 @keyframes mbpop{from{opacity:0;scale:1.35;translate:0 -24px}}
