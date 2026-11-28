@@ -30,7 +30,7 @@ main,main>section,.wrap,.card,.site-footer{isolation:isolate}
 html,body{overflow-x:clip}
 @media (max-width:1000px){.tori-wrap,.wrap:has(> .tori-photo){grid-template-columns:1fr}.tori-photo{width:280px;margin:32px auto 0}.tori-strip{grid-template-columns:1fr 1fr}}
 @media (max-width:560px){.tori-strip{grid-template-columns:1fr}}
-@media (max-width:1180px){.hero .hd,.page-head .hd,.dark .hd{display:block!important;position:static!important;width:min(300px,78%)!important;height:auto!important;margin:28px auto 0}.page-head .hd{width:min(200px,55%)!important}.swim{width:64px!important}.swim svg{width:64px!important}}
+@media (max-width:1180px){.hero .hd,.page-head .hd,.dark .hd{display:block!important;position:static!important;width:min(300px,78%)!important;height:auto!important;margin:28px auto 0}.page-head .hd{width:min(200px,55%)!important}.swim{width:88px!important}.swim svg{width:88px!important}}
 @supports (animation-timeline: scroll()){.hw.hwhead{animation:mbin linear both;animation-timeline:scroll(root);animation-range:0px 24px}}
 
 .stk{filter:drop-shadow(2px 0 0 #fff) drop-shadow(-2px 0 0 #fff) drop-shadow(0 2px 0 #fff) drop-shadow(0 -2px 0 #fff) drop-shadow(2px 4px 3px rgba(10,26,47,.18))}
@@ -40,7 +40,7 @@ html,body{overflow-x:clip}
 @keyframes mbpx{from{translate:0 50px}to{translate:0 -50px}}
 @keyframes mbfly{from{translate:-30px 6px}to{translate:30px -6px}}
 @keyframes mbrise{from{translate:0 60px;opacity:.2}}
-@keyframes mbswim{to{left:calc(100% - 90px)}}
+@keyframes mbswim{to{left:calc(100% - 126px)}}
 @keyframes mbbob2{0%,100%{translate:0 0;rotate:-4deg}50%{translate:0 -8px;rotate:4deg}}
 .pop{animation:mbpop .8s cubic-bezier(.2,.9,.3,1.3) .3s both}.tape{animation:mbtape .5s ease-out .5s both;transform-origin:left}
 .tide{animation:mbtide 4s linear infinite}.bob{animation:mbbob2 4s ease-in-out infinite}
