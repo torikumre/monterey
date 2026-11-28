@@ -3,7 +3,7 @@ html.mb-intro::after{content:"";position:fixed;inset:0;z-index:9998;background:#
 html.mb-intro.mb-intro-ready::after{display:none}
 .mbi{position:fixed;inset:0;z-index:9999;background:#0A1A2F;color:#fff;cursor:pointer;font-family:Montserrat,system-ui,sans-serif}
 .mbi-c{position:absolute;top:26px;left:32px;right:32px;display:flex;justify-content:space-between;gap:16px;font:600 11px/1.4 Montserrat,sans-serif;letter-spacing:.16em;text-transform:uppercase;color:#8fa3bd;opacity:0;animation:mbi-fade .5s ease .1s forwards}
-.mbi-f{position:absolute;z-index:2;left:32px;bottom:26px;font:italic 300 15px/1.4 Montserrat,sans-serif;color:#c9d3df;opacity:0;animation:mbi-fade .5s ease .3s forwards}
+.mbi-f{position:absolute;z-index:2;left:clamp(18px,3vw,48px);bottom:clamp(22px,4vh,44px);font:italic 300 clamp(15px,1.8vw,28px)/1.3 Montserrat,sans-serif;color:#c9d3df;opacity:0;animation:mbi-fade .5s ease .3s forwards}
 .mbi-s{position:absolute;inset:0;display:grid;place-items:center;padding:0 24px}
 .mbi-a,.mbi-b{grid-area:1/1}
 .mbi-a{display:grid;justify-items:start;animation:mbi-leave .45s cubic-bezier(.6,0,.4,1) 2.1s forwards}
