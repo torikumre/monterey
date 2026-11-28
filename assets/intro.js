@@ -13,7 +13,7 @@ var H='<svg class="mbi-edge" viewBox="0 0 1440 40" preserveAspectRatio="none" ar
 function go(){var el=document.createElement('div');el.className='mbi';el.setAttribute('aria-hidden','true');el.innerHTML=H;
  document.body.insertBefore(el,document.body.firstChild);d.classList.add('mb-intro-ready');clearTimeout(fail);
  try{sessionStorage.setItem('mbai-intro','1');}catch(e){}
- var t=setTimeout(function(){el.classList.add('out');},4300);
+ var t=setTimeout(function(){el.classList.add('out');},4700);
  el.addEventListener('click',function(){clearTimeout(t);el.classList.add('skip');});
  el.addEventListener('animationend',function(e){if(e.animationName==='mbi-ebb'){el.parentNode&&el.parentNode.removeChild(el);d.classList.remove('mb-intro','mb-intro-ready');}});}
 if(document.body)go();else document.addEventListener('DOMContentLoaded',go);})();
