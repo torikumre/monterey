@@ -23,6 +23,9 @@ main,main>section,.wrap,.card,.site-footer{isolation:isolate}
 @keyframes mbmq{to{transform:translateX(-50%)}}
 .mqi{animation:mbmq 45s linear infinite}.mq:hover .mqi{animation-play-state:paused}
 .chambers .dd,.chambers svg{display:inline-block}
+.wrap:has(> .tori){display:grid;grid-template-columns:minmax(0,720px) minmax(0,400px);gap:64px;align-items:start}
+@media (max-width:1000px){.wrap:has(> .tori){grid-template-columns:1fr}.tori{margin:24px auto 0}}
+@media (max-width:420px){.tori{transform:scale(.88);transform-origin:top left}}
 @supports (animation-timeline: scroll()){.hw.hwhead{animation:mbin linear both;animation-timeline:scroll(root);animation-range:0px 140px}}
 
 .stk{filter:drop-shadow(2px 0 0 #fff) drop-shadow(-2px 0 0 #fff) drop-shadow(0 2px 0 #fff) drop-shadow(0 -2px 0 #fff) drop-shadow(2px 4px 3px rgba(10,26,47,.18))}
