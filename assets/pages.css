@@ -32,7 +32,8 @@ html,body{overflow-x:clip}
 .js-draw svg[style*="--sw"] *{vector-effect:none!important;stroke-width:var(--sw)!important}
 .js-draw .hw.done{clip-path:none!important;opacity:1!important}
 .js-draw .hw{animation:none!important;opacity:clamp(0,calc(var(--p,0) * 4),1);clip-path:inset(-60% calc((1 - var(--p,0)) * 160% - 60%) -60% -40%)}
-.js-draw:not(.sb-on) .draw:not(.hero-sk){visibility:hidden}
+.js-draw:not(.sb-on) .draw:not(.page-head .draw){visibility:hidden}
+.js-draw .page-head .hw:not(.tornin),.js-draw .page-head .pop:not(.tornin),.js-draw .page-head .tape:not(.tornin){--p:1}
 .js-draw .pop{animation:none!important;opacity:clamp(0,calc(var(--p,0) * 3),1);scale:calc(1.35 - .35 * var(--p,0));translate:0 calc((1 - var(--p,0)) * -24px)}
 .js-draw .tape{animation:none!important;opacity:clamp(0,calc(var(--p,0) * 4),1);scale:var(--p,0) 1;transform-origin:left center}
 .js-draw .tornin{animation:none!important;translate:calc((var(--p,0) - 1) * 100%) 0}
