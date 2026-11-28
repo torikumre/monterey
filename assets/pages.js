@@ -2,15 +2,16 @@
 (function(){var d=document.documentElement;if(!d.classList.contains('js-draw'))return;window.__sbReady=1;
 var GEO='path,circle,ellipse,rect,line,polyline,polygon';
 function go(){
-/* ONLY the big hero sketch is drawn at load. Everything else (sketches, notes, underlines, circles, tape, stamps, polaroids, torn paper)
+/* Everything in the page hero (big sketch, margin note, title underline, circles) is drawn at load. Everything else (sketches, notes, underlines, circles, tape, stamps, polaroids, torn paper)
    starts blank and is drawn/placed by scroll position: forward only, always finishes. First-screen pieces draw over the first ~30% of a screen of scrolling;
    lower pieces start when they reach the bottom edge and finish around 60% down the screen. */
 var targets=[].slice.call(document.querySelectorAll('.draw')).filter(function(t){return !(t.parentElement&&t.parentElement.closest('.draw'));});
 var notes=[].slice.call(document.querySelectorAll('.hw'));
 var pieces=[].slice.call(document.querySelectorAll('.pop,.tape,.tornin'));
 var items=[],vh=0,queued=false,swim=document.querySelector('.prog .swim');
+function inHead(e){return !!e.closest('.page-head')&&!e.closest('.tornin');}
 function ownerSvg(t){return t.tagName.toLowerCase()==='svg'?t:t.ownerSVGElement;}
-function prepare(t){var svg=ownerSvg(t);if(!svg)return null;var it={el:t,svg:svg,lines:[],clip:false,p:-1,hero:!!t.closest('.hero-sk')};
+function prepare(t){var svg=ownerSvg(t);if(!svg)return null;var it={el:t,svg:svg,lines:[],clip:false,p:-1,hero:inHead(t)};
  if((svg.getAttribute('preserveAspectRatio')||'')==='none'){it.clip=true;return it;}
  [].slice.call(t.querySelectorAll(GEO)).concat(t.matches(GEO)?[t]:[]).forEach(function(g){
   g.removeAttribute('pathLength');if(g.hasAttribute('stroke-dasharray'))return;
@@ -21,7 +22,7 @@ function penWidth(it){var vb=it.svg.viewBox&&it.svg.viewBox.baseVal,r=it.svg.get
 function paint(it,p){if(it.clip){it.svg.style.clipPath=p>=1?'none':'inset(-20% '+((1-p)*100).toFixed(1)+'% -20% -20%)';return;}
  for(var k=0;k<it.lines.length;k++){var l=it.lines[k];l.g.style.strokeDasharray=l.L+' '+(l.L+2);l.g.style.strokeDashoffset=(l.L*(1-p)).toFixed(2);l.g.style.strokeOpacity=p<0.02?'0':'';}}
 function measure(){vh=window.innerHeight;
- if(!items.length){items=targets.map(prepare).filter(Boolean);notes.forEach(function(n){items.push({el:n,v:true,note:true,p:-1});});pieces.forEach(function(n){items.push({el:n,v:true,p:-1});});}
+ if(!items.length){items=targets.map(prepare).filter(Boolean);notes.forEach(function(n){items.push({el:n,v:true,note:true,p:-1,hero:inHead(n)});});pieces.forEach(function(n){items.push({el:n,v:true,p:-1,hero:inHead(n)});});}
  items.forEach(function(it){if(it.svg)penWidth(it);});tick(true);d.classList.add('sb-on');}
 function tick(force){queued=false;var y=window.scrollY,atEnd=y+vh>=document.documentElement.scrollHeight-60;
  for(var k=0;k<items.length;k++){var it=items[k],p;if(it.p>=1&&!force)continue;
