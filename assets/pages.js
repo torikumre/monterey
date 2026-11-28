@@ -1,4 +1,4 @@
-/* Monterey Bay AI | scroll-draws sketches (forward only, always finishes), drops scrapbook pieces in. Not used by the home page. */
+/* Monterey Bay AI | sketches draw in as you scroll (forward only, always finish). Not used by the home page. */
 (function(){var d=document.documentElement;if(!d.classList.contains('js-draw'))return;window.__sbReady=1;
 var GEO='path,circle,ellipse,rect,line,polyline,polygon';
 function go(){

@@ -67,4 +67,7 @@ html,body{overflow-x:clip}
 
 h2 .mg{width:180px!important}
 .stk,.glass,.mg,.rise{animation:none!important;translate:none!important}
-@media (max-width:1399px){.hw:not(.hwhead),.pol,.lbl,.stk,.sb:not(.fly),.torn{display:none}.page-head .hd{display:block!important;position:static!important;width:min(200px,55%)!important;height:auto!important;margin:24px auto 0}}
+.page-head .wrap.has-hero{position:relative}
+.hero-sk{display:block;width:min(300px,78%);height:auto;margin:28px auto 0}
+@media (min-width:1100px){.page-head .wrap.has-hero{padding-right:390px;min-height:290px}.hero-sk{position:absolute;right:20px;top:50%;translate:0 -50%;width:340px;max-height:300px;margin:0}.page-head .wrap.prose.has-hero{padding-right:20px;min-height:0}.wrap.prose .hero-sk{right:auto;left:calc(100% + 28px);width:min(300px, calc((100vw - 780px) / 2 - 24px))}}
+@media (max-width:1399px){.hw:not(.hwhead),.pol,.lbl,.stk,.sb:not(.fly),.torn{display:none}}
