@@ -30,6 +30,7 @@ main,main>section,.wrap,.card,.site-footer{isolation:isolate}
 html,body{overflow-x:clip}
 .js-draw .draw path,.js-draw .draw circle,.js-draw .draw ellipse,.js-draw .draw rect,.js-draw .draw line{animation:none}
 .js-draw svg[style*="--sw"] *{vector-effect:none!important;stroke-width:var(--sw)!important}
+.js-draw .hw.done{clip-path:none!important;opacity:1!important}
 .js-draw .hw:not(.hwhead){animation:none;opacity:calc(var(--p,1) * 4);clip-path:inset(-60% calc((1 - var(--p,1)) * 160% - 60%) -60% -40%)}
 .js-draw .pop:not(.is-in),.js-draw .tape:not(.is-in){animation:none;opacity:0}
 .js-draw .pop.is-in{animation:mbpop .8s cubic-bezier(.2,.9,.3,1.3) both}
@@ -70,4 +71,6 @@ h2 .mg{width:180px!important}
 .page-head .wrap.has-hero{position:relative}
 .hero-sk{display:block;width:min(300px,78%);height:auto;margin:28px auto 0}
 @media (min-width:1100px){.page-head .wrap.has-hero{padding-right:390px;min-height:290px}.hero-sk{position:absolute;right:20px;top:50%;translate:0 -50%;width:340px;max-height:300px;margin:0}.page-head .wrap.prose.has-hero{padding-right:20px;min-height:0}.wrap.prose .hero-sk{right:auto;left:calc(100% + 28px);width:min(300px, calc((100vw - 780px) / 2 - 24px))}}
+.prog .swim{animation:none!important;width:120px!important;bottom:2px!important}.prog .swim svg{width:120px!important;height:auto}
+@media (max-width:700px){.prog .swim{width:88px!important}.prog .swim svg{width:88px!important}}
 @media (max-width:1399px){.hw:not(.hwhead),.pol,.lbl,.stk,.sb:not(.fly),.torn{display:none}}
