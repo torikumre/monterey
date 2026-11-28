@@ -28,7 +28,8 @@ main,main>section,.wrap,.card,.site-footer{isolation:isolate}
 .tori-signoff{grid-column:1/-1;text-align:center;margin-top:18px!important;rotate:-2deg}
 @media (max-width:560px){.tori-strip>div{margin-top:6px!important}.tori-strip>div:nth-child(odd){rotate:-2deg!important}.tori-strip>div:nth-child(even){rotate:2deg!important}}
 html,body{overflow-x:clip}
-.js-draw .draw path:not([stroke-dasharray]),.js-draw .draw circle:not([stroke-dasharray]),.js-draw .draw ellipse,.js-draw .draw rect:not([stroke-dasharray]){animation:none;stroke-dasharray:var(--p,1) 1;stroke-opacity:calc(var(--p,1) * 40)}
+.js-draw .draw path,.js-draw .draw circle,.js-draw .draw ellipse,.js-draw .draw rect,.js-draw .draw line{animation:none}
+.js-draw svg[style*="--sw"] *{vector-effect:none!important;stroke-width:var(--sw)!important}
 .js-draw .hw:not(.hwhead){animation:none;opacity:calc(var(--p,1) * 4);clip-path:inset(-60% calc((1 - var(--p,1)) * 160% - 60%) -60% -40%)}
 .js-draw .pop:not(.is-in),.js-draw .tape:not(.is-in){animation:none;opacity:0}
 .js-draw .pop.is-in{animation:mbpop .8s cubic-bezier(.2,.9,.3,1.3) both}
@@ -65,4 +66,5 @@ html,body{overflow-x:clip}
 @media (prefers-reduced-motion:reduce){.mqi{animation:none}.mq{overflow-x:auto}}
 
 h2 .mg{width:180px!important}
+.stk,.glass,.mg,.rise{animation:none!important;translate:none!important}
 @media (max-width:1399px){.hw:not(.hwhead),.pol,.lbl,.stk,.sb:not(.fly),.torn{display:none}.page-head .hd{display:block!important;position:static!important;width:min(200px,55%)!important;height:auto!important;margin:24px auto 0}}
