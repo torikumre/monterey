@@ -17,6 +17,13 @@ a.card:hover .dd{animation:mbwig .6s ease}
 @media (max-width:1180px){.mg,.hd,.sb,.hw{display:none}}
 @media (prefers-reduced-motion:reduce){*{animation:none!important}}
 
+main,main>section,.wrap,.card,.site-footer{isolation:isolate}
+.hw,.pol,.lbl,.stk,.sb,.torn,.mg,.hd{z-index:-1!important}
+.tape{z-index:5!important}
+@keyframes mbmq{to{transform:translateX(-50%)}}
+.mqi{animation:mbmq 45s linear infinite}.mq:hover .mqi{animation-play-state:paused}
+.chambers .dd,.chambers svg{display:inline-block}
+
 .stk{filter:drop-shadow(2px 0 0 #fff) drop-shadow(-2px 0 0 #fff) drop-shadow(0 2px 0 #fff) drop-shadow(0 -2px 0 #fff) drop-shadow(2px 4px 3px rgba(10,26,47,.18))}
 @keyframes mbpop{from{opacity:0;scale:1.35;translate:0 -24px}}
 @keyframes mbtape{from{opacity:0;scale:0 1}}
@@ -39,3 +46,4 @@ a.card:hover .dd{animation:mbwig .6s ease}
 .swim{animation:mbswim linear both;animation-timeline:scroll(root)}
 .mg{animation:mbpx linear both;animation-timeline:view()}}
 @media (max-width:1180px){.pol,.lbl,.glass,.stk,.torn{display:none}}
+@media (prefers-reduced-motion:reduce){.mqi{animation:none}.mq{overflow-x:auto}}
