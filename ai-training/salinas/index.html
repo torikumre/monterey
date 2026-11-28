@@ -23,8 +23,13 @@
 <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700&family=Caveat:wght@500;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/assets/site.css">
+<link rel="stylesheet" href="/assets/pages.css?v=b7cc1797">
+<link rel="stylesheet" href="/assets/intro.css?v=b548d080">
+<script src="/assets/intro.js?v=b548d080"></script>
+<script>(function(){var d=document.documentElement;if('IntersectionObserver' in window&&!matchMedia('(prefers-reduced-motion: reduce)').matches){d.classList.add('js-draw');setTimeout(function(){if(!window.__sbReady)d.classList.remove('js-draw');},3000);}})();</script>
+<script src="/assets/pages.js?v=b7cc1797" defer></script>
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -117,98 +122,99 @@
 }
 </script>
 </head>
-<body>
+<body><svg aria-hidden="true" height="0" style="position:absolute;width:0;height:0" width="0">
+<filter height="120%" id="rgh1" width="120%" x="-10%" y="-10%"><feTurbulence baseFrequency="0.035" numOctaves="2" seed="3" type="fractalNoise"></feTurbulence><feDisplacementMap in="SourceGraphic" scale="3.2"></feDisplacementMap></filter>
+<filter height="120%" id="rgh2" width="120%" x="-10%" y="-10%"><feTurbulence baseFrequency="0.05" numOctaves="2" seed="11" type="fractalNoise"></feTurbulence><feDisplacementMap in="SourceGraphic" scale="4.5"></feDisplacementMap></filter>
+</svg>
 <a class="skip" href="#main">Skip to content</a>
 <header class="site-header">
-  <div class="wrap">
-    <a class="brand" href="/" aria-label="Monterey Bay AI home">
-      <img src="/assets/otter-32.png" srcset="/assets/otter-64.png 2x, /assets/otter-96.png 3x" width="32" height="32" alt="">
-      <span class="wordmark">montereybay<b>.ai</b></span>
-    </a>
-    <nav class="nav" aria-label="Main"><a href="/human-again/">Human Again</a><a href="/learn/">Learn</a><a href="/events/">Events</a><a href="/stamp/">The Stamp</a><a href="/journal/">Journal</a><a href="/about/">About</a><a href="/contact/">Contact</a></nav>
-    <details class="menu"><summary>Menu</summary><nav aria-label="Main mobile"><a href="/human-again/">Human Again</a><a href="/learn/">Learn</a><a href="/events/">Events</a><a href="/stamp/">The Stamp</a><a href="/journal/">Journal</a><a href="/about/">About</a><a href="/contact/">Contact</a></nav></details>
-  </div>
+<div class="wrap">
+<a aria-label="Monterey Bay AI home" class="brand" href="/">
+<img alt="" height="32" src="/assets/otter-32.png" srcset="/assets/otter-64.png 2x, /assets/otter-96.png 3x" width="32"/>
+<span class="wordmark">montereybay<b>.ai</b></span>
+</a>
+<nav aria-label="Main" class="nav"><a href="/human-again/">Human Again</a><a href="/learn/">Learn</a><a href="/events/">Events</a><a href="/stamp/">The Stamp</a><a href="/journal/">Journal</a><a href="/about/">About</a><a href="/contact/">Contact</a></nav>
+<details class="menu"><summary>Menu</summary><nav aria-label="Main mobile"><a href="/human-again/">Human Again</a><a href="/learn/">Learn</a><a href="/events/">Events</a><a href="/stamp/">The Stamp</a><a href="/journal/">Journal</a><a href="/about/">About</a><a href="/contact/">Contact</a></nav></details>
+</div>
 </header>
 <main id="main">
-
-<section class="page-head">
-  <div class="wrap">
-    <span class="eyebrow">AI training &middot; Salinas, California</span>
-    <h1>AI training in Salinas</h1>
-    <p class="answer">Monterey Bay AI teaches practical, ethical AI in Salinas. We are a 501(c)(3) nonprofit offering hands-on workshops, certifications and curriculum, in person in Salinas and around Monterey Bay, and online.</p>
-  </div>
-</section>
-<section style="padding-top:8px">
-  <div class="wrap prose">
-    <h2 style="margin-top:0">AI training for Salinas</h2>
-    <p>Salinas is the county seat and sits at the center of the Salinas Valley's farming region. A lot of the work here is small business, family business and nonprofit work. That is exactly who our training is for.</p>
-    <p>In Salinas we focus on the jobs that eat the most time for small teams: quotes, scheduling, follow-ups, customer messages that a person checks, and a short AI policy so everyone uses the tools the same way.</p>
-    <p>For a Salinas business, the free <a href="/acceptable-use-policy/">AI acceptable-use template</a> is a good first step.</p>
-    <!-- EDITOR NOTE: add where you meet in Salinas (venue or partner) once confirmed. Local proof makes this page stronger. -->
-    <h2>What we cover</h2>
-    <ul>
-  <li><strong>Prompting that works.</strong> How to give AI context, examples and limits so the first draft is close.</li>
-  <li><strong>Business and lifestyle automation.</strong> Email, scheduling, intake forms, follow-ups, notes. The repeat tasks that eat a week.</li>
-  <li><strong>AI security.</strong> Phishing, voice clones, fake invoices, and what not to paste into a chatbot. See <a href="/ai-security/">AI security</a>.</li>
-  <li><strong>Acceptable use.</strong> Writing a short AI policy your team will follow. See <a href="/acceptable-use-policy/">AI acceptable use</a>.</li>
-  <li><strong>Role-specific training.</strong> The same tools, taught through the work of a front desk, a classroom, a clinic office, a shop or a nonprofit.</li>
-  <li><strong>Technology literacy.</strong> For people starting from zero. Accounts, files, passwords and what AI actually is.</li>
+<section class="page-head" style="position:relative">
+<div class="wrap has-hero" style="position:relative">
+<span class="eyebrow">AI training · Salinas, California</span>
+<h1>AI training in <span style="position:relative;white-space:nowrap">Salinas<svg aria-hidden="true" class="draw" fill="none" preserveAspectRatio="none" stroke="#9A8CFF" stroke-linecap="round" stroke-width="2.6" style="position:absolute;left:-2%;bottom:-0.28em;width:104%;height:0.5em;overflow:visible;pointer-events:none" viewBox="0 0 200 20"><g filter="url(#rgh1)"><path d="M4 12 C 50 4, 110 18, 196 8 M30 16 C 80 10, 130 16, 170 13" pathLength="1" vector-effect="non-scaling-stroke"></path></g></svg></span></h1>
+<p class="answer">Monterey Bay AI teaches practical, ethical AI in Salinas. We are a 501(c)(3) nonprofit offering hands-on workshops, certifications and curriculum, in person in Salinas and around Monterey Bay, and online.</p>
+<svg aria-hidden="true" class="draw hero-sk" data-sk="otter_crate" fill="none" stroke="#0A1A2F" stroke-linecap="round" stroke-linejoin="round" style="overflow:visible;" viewBox="0 0 200 170"><g opacity=".9" stroke="none" transform="translate(4.4 3.6)"><g transform="translate(40 4) scale(1)"><circle cx="44" cy="20" fill="none" r="6"></circle><circle cx="76" cy="20" fill="none" r="6"></circle><path d="M34 130 C 26 92, 34 62, 60 58 C 86 62, 94 92, 86 130" fill="none"></path><path d="M46 128 C 44 104, 48 90, 60 88 C 72 90, 76 104, 74 128" fill="#A9CFF7"></path><circle cx="60" cy="38" fill="none" r="23"></circle><circle cx="46" cy="46" fill="#A9CFF7" r="4.5"></circle><circle cx="74" cy="46" fill="#A9CFF7" r="4.5"></circle><ellipse cx="60" cy="44" fill="none" rx="4" ry="3"></ellipse><path d="M55 51 q2.5 3 5 0 q2.5 3 5 0"></path><path d="M40 44 L22 40 M40 48 L20 50 M40 52 L24 58 M80 44 L98 40 M80 49 L100 52"></path><path d="M48 35 q4 -5 8 0 M64 35 q4 -5 8 0"></path></g><rect fill="none" height="52" rx="3" width="96" x="52" y="104"></rect><path d="M52 122 h96 M52 138 h96 M70 104 v52 M130 104 v52"></path><path d="M74 104 C 62 100, 62 86, 74 84 C 86 86, 86 100, 74 104 Z M100 104 C 88 100, 88 86, 100 84 C 112 86, 112 100, 100 104 Z M126 104 C 114 100, 114 86, 126 84 C 138 86, 138 100, 126 104 Z" fill="#A9CFF7"></path><path d="M70 86 l4 -5 l4 5 M96 86 l4 -5 l4 5 M122 86 l4 -5 l4 5"></path><ellipse cx="54" cy="116" fill="none" rx="7" ry="5"></ellipse><ellipse cx="146" cy="116" fill="none" rx="7" ry="5"></ellipse><path d="M4 164 h192"></path></g><g filter="url(#rgh1)"><g transform="translate(40 4) scale(1)"><circle cx="44" cy="20" fill="#FFFFFF" pathLength="1" r="6"></circle><circle cx="76" cy="20" fill="#FFFFFF" pathLength="1" r="6"></circle><path d="M34 130 C 26 92, 34 62, 60 58 C 86 62, 94 92, 86 130" fill="#FFFFFF" pathLength="1"></path><path d="M46 128 C 44 104, 48 90, 60 88 C 72 90, 76 104, 74 128" fill="#FFFFFF" pathLength="1"></path><circle cx="60" cy="38" fill="#FFFFFF" pathLength="1" r="23"></circle><circle cx="46" cy="46" fill="#FFFFFF" pathLength="1" r="4.5" stroke="none"></circle><circle cx="74" cy="46" fill="#FFFFFF" pathLength="1" r="4.5" stroke="none"></circle><ellipse cx="60" cy="44" fill="#0A1A2F" pathLength="1" rx="4" ry="3"></ellipse><path d="M55 51 q2.5 3 5 0 q2.5 3 5 0" pathLength="1"></path><path d="M40 44 L22 40 M40 48 L20 50 M40 52 L24 58 M80 44 L98 40 M80 49 L100 52" pathLength="1"></path><path d="M48 35 q4 -5 8 0 M64 35 q4 -5 8 0" pathLength="1"></path></g><rect fill="#FFFFFF" height="52" pathLength="1" rx="3" width="96" x="52" y="104"></rect><path d="M52 122 h96 M52 138 h96 M70 104 v52 M130 104 v52" pathLength="1"></path><path d="M74 104 C 62 100, 62 86, 74 84 C 86 86, 86 100, 74 104 Z M100 104 C 88 100, 88 86, 100 84 C 112 86, 112 100, 100 104 Z M126 104 C 114 100, 114 86, 126 84 C 138 86, 138 100, 126 104 Z" fill="#FFFFFF" pathLength="1"></path><path d="M70 86 l4 -5 l4 5 M96 86 l4 -5 l4 5 M122 86 l4 -5 l4 5" pathLength="1"></path><ellipse cx="54" cy="116" fill="#FFFFFF" pathLength="1" rx="7" ry="5"></ellipse><ellipse cx="146" cy="116" fill="#FFFFFF" pathLength="1" rx="7" ry="5"></ellipse><path d="M4 164 h192" pathLength="1"></path></g><g filter="url(#rgh2)" opacity=".38" transform="translate(1.2 -0.8)"><g transform="translate(40 4) scale(1)"><circle cx="44" cy="20" fill="none" pathLength="1" r="6"></circle><circle cx="76" cy="20" fill="none" pathLength="1" r="6"></circle><path d="M34 130 C 26 92, 34 62, 60 58 C 86 62, 94 92, 86 130" fill="none" pathLength="1"></path><path d="M46 128 C 44 104, 48 90, 60 88 C 72 90, 76 104, 74 128" fill="none" pathLength="1"></path><circle cx="60" cy="38" fill="none" pathLength="1" r="23"></circle><circle cx="46" cy="46" fill="none" pathLength="1" r="4.5" stroke="none"></circle><circle cx="74" cy="46" fill="none" pathLength="1" r="4.5" stroke="none"></circle><ellipse cx="60" cy="44" fill="#0A1A2F" pathLength="1" rx="4" ry="3"></ellipse><path d="M55 51 q2.5 3 5 0 q2.5 3 5 0" pathLength="1"></path><path d="M40 44 L22 40 M40 48 L20 50 M40 52 L24 58 M80 44 L98 40 M80 49 L100 52" pathLength="1"></path><path d="M48 35 q4 -5 8 0 M64 35 q4 -5 8 0" pathLength="1"></path></g><rect fill="none" height="52" pathLength="1" rx="3" width="96" x="52" y="104"></rect><path d="M52 122 h96 M52 138 h96 M70 104 v52 M130 104 v52" pathLength="1"></path><path d="M74 104 C 62 100, 62 86, 74 84 C 86 86, 86 100, 74 104 Z M100 104 C 88 100, 88 86, 100 84 C 112 86, 112 100, 100 104 Z M126 104 C 114 100, 114 86, 126 84 C 138 86, 138 100, 126 104 Z" fill="none" pathLength="1"></path><path d="M70 86 l4 -5 l4 5 M96 86 l4 -5 l4 5 M122 86 l4 -5 l4 5" pathLength="1"></path><ellipse cx="54" cy="116" fill="none" pathLength="1" rx="7" ry="5"></ellipse><ellipse cx="146" cy="116" fill="none" pathLength="1" rx="7" ry="5"></ellipse><path d="M4 164 h192" pathLength="1"></path></g></svg><span class="hw" style="position:absolute;z-index:3;font-family:Caveat,cursive;font-weight:600;font-size:30px;line-height:1.05;color:#9A8CFF;transform:rotate(-5deg);white-space:normal;pointer-events:none;left:-152px;top:18px;width:140px">hi, Salinas!</span></div>
+<div aria-hidden="true" class="torn tornin" style="position:absolute;left:-2%;width:104%;bottom:-18px;height:34px;background:#E9E6FF;clip-path:polygon(0.0% 2px,2.5% 2px,5.0% 5px,7.5% 1px,10.0% 8px,12.5% 2px,15.0% 6px,17.5% 4px,20.0% 7px,22.5% 8px,25.0% 7px,27.5% 4px,30.0% 1px,32.5% 5px,35.0% 3px,37.5% 2px,40.0% 0px,42.5% 6px,45.0% 6px,47.5% 6px,50.0% 3px,52.5% 4px,55.0% 7px,57.5% 6px,60.0% 1px,62.5% 2px,65.0% 2px,67.5% 1px,70.0% 2px,72.5% 4px,75.0% 1px,77.5% 7px,80.0% 4px,82.5% 6px,85.0% 1px,87.5% 3px,90.0% 6px,92.5% 2px,95.0% 6px,97.5% 2px,100.0% 0px,100.0% calc(100% - 5px),97.5% calc(100% - 7px),95.0% calc(100% - 3px),92.5% calc(100% - 2px),90.0% calc(100% - 7px),87.5% calc(100% - 4px),85.0% calc(100% - 5px),82.5% calc(100% - 8px),80.0% calc(100% - 3px),77.5% calc(100% - 3px),75.0% calc(100% - 7px),72.5% calc(100% - 3px),70.0% calc(100% - 8px),67.5% calc(100% - 7px),65.0% calc(100% - 5px),62.5% calc(100% - 7px),60.0% calc(100% - 8px),57.5% calc(100% - 5px),55.0% calc(100% - 2px),52.5% calc(100% - 6px),50.0% calc(100% - 5px),47.5% calc(100% - 6px),45.0% calc(100% - 4px),42.5% calc(100% - 2px),40.0% calc(100% - 2px),37.5% calc(100% - 2px),35.0% calc(100% - 6px),32.5% calc(100% - 5px),30.0% calc(100% - 6px),27.5% calc(100% - 2px),25.0% calc(100% - 5px),22.5% calc(100% - 0px),20.0% calc(100% - 3px),17.5% calc(100% - 6px),15.0% calc(100% - 1px),12.5% calc(100% - 7px),10.0% calc(100% - 2px),7.5% calc(100% - 2px),5.0% calc(100% - 1px),2.5% calc(100% - 3px),0.0% calc(100% - 1px));z-index:2;pointer-events:none"></div></section>
+<section style="padding-top:8px;position:relative">
+<div class="wrap prose">
+<h2 style="margin-top:0;position:relative">AI training for Salinas<svg aria-hidden="true" class="mg draw" data-sk="map_pin_shell" fill="none" stroke="#0A1A2F" stroke-linecap="round" stroke-linejoin="round" style="overflow:visible;" viewBox="0 0 90 110"><g opacity=".9" stroke="none" transform="translate(2.5 2.0)"><path d="M45 104 C 30 80, 14 64, 14 44 a31 31 0 0 1 62 0 C 76 64, 60 80, 45 104 Z" fill="#A9CFF7"></path><path d="M45 60 L30 44 C 32 28, 58 28, 60 44 Z" fill="none"></path><path d="M45 60 L38 36 M45 60 L45 33 M45 60 L52 36"></path></g><g filter="url(#rgh1)"><path d="M45 104 C 30 80, 14 64, 14 44 a31 31 0 0 1 62 0 C 76 64, 60 80, 45 104 Z" fill="#FFFFFF" pathLength="1"></path><path d="M45 60 L30 44 C 32 28, 58 28, 60 44 Z" fill="#FFFFFF" pathLength="1"></path><path d="M45 60 L38 36 M45 60 L45 33 M45 60 L52 36" pathLength="1"></path></g><g filter="url(#rgh2)" opacity=".38" transform="translate(1.2 -0.8)"><path d="M45 104 C 30 80, 14 64, 14 44 a31 31 0 0 1 62 0 C 76 64, 60 80, 45 104 Z" fill="none" pathLength="1"></path><path d="M45 60 L30 44 C 32 28, 58 28, 60 44 Z" fill="none" pathLength="1"></path><path d="M45 60 L38 36 M45 60 L45 33 M45 60 L52 36" pathLength="1"></path></g></svg></h2>
+<p>Salinas is the county seat and sits at the center of the Salinas Valley's farming region. A lot of the work here is small business, family business and nonprofit work. That is exactly who our training is for.</p>
+<p>In Salinas we focus on the jobs that eat the most time for small teams: quotes, scheduling, follow-ups, customer messages that a person checks, and a short AI policy so everyone uses the tools the same way.</p>
+<p>For a Salinas business, the free <a href="/acceptable-use-policy/">AI acceptable-use template</a> is a good first step.</p>
+<!-- EDITOR NOTE: add where you meet in Salinas (venue or partner) once confirmed. Local proof makes this page stronger. -->
+<h2>What we cover</h2>
+<ul>
+<li><strong>Prompting that works.</strong> How to give AI context, examples and limits so the first draft is close.</li>
+<li><strong>Business and lifestyle automation.</strong> Email, scheduling, intake forms, follow-ups, notes. The repeat tasks that eat a week.</li>
+<li><strong>AI security.</strong> Phishing, voice clones, fake invoices, and what not to paste into a chatbot. See <a href="/ai-security/">AI security</a>.</li>
+<li><strong>Acceptable use.</strong> Writing a short AI policy your team will follow. See <a href="/acceptable-use-policy/">AI acceptable use</a>.</li>
+<li><strong>Role-specific training.</strong> The same tools, taught through the work of a front desk, a classroom, a clinic office, a shop or a nonprofit.</li>
+<li><strong>Technology literacy.</strong> For people starting from zero. Accounts, files, passwords and what AI actually is.</li>
 </ul>
-    <h2>How to start</h2>
-    <p>Email <a href="mailto:info@montereybay.ai?subject=AI%20training%20in%20Salinas">info@montereybay.ai</a> with what you want to learn and whether you want a group session in Salinas or online. Watch <a href="https://www.instagram.com/montereybay.ai/">@montereybay.ai</a> for upcoming dates.</p>
-    <p>For the full picture, including how we compare with other options around the bay, see <a href="/ai-training-monterey-bay/">AI training in Monterey Bay</a>.</p>
-    <div class="actions"><a class="btn btn-primary" href="/ai-training-monterey-bay/">AI training in Monterey Bay</a><a class="btn btn-ghost" href="/workshops/">Workshops</a></div>
-  </div>
-</section>
-
+<h2 style="position:relative">How to start<svg aria-hidden="true" class="mg draw" data-sk="envelope" fill="none" stroke="#0A1A2F" stroke-linecap="round" stroke-linejoin="round" style="overflow:visible;" viewBox="0 0 100 90"><g opacity=".9" stroke="none" transform="translate(2.5 2.0)"><rect fill="none" height="54" rx="4" width="80" x="10" y="20"></rect><path d="M10 24 L50 52 L90 24"></path><rect fill="#A9CFF7" height="10" width="12" x="70" y="28"></rect></g><g filter="url(#rgh1)"><rect fill="#FFFFFF" height="54" pathLength="1" rx="4" width="80" x="10" y="20"></rect><path d="M10 24 L50 52 L90 24" pathLength="1"></path><rect fill="#FFFFFF" height="10" pathLength="1" width="12" x="70" y="28"></rect></g><g filter="url(#rgh2)" opacity=".38" transform="translate(1.2 -0.8)"><rect fill="none" height="54" pathLength="1" rx="4" width="80" x="10" y="20"></rect><path d="M10 24 L50 52 L90 24" pathLength="1"></path><rect fill="none" height="10" pathLength="1" width="12" x="70" y="28"></rect></g></svg></h2>
+<p>Email <a href="mailto:info@montereybay.ai?subject=AI%20training%20in%20Salinas">info@montereybay.ai</a> with what you want to learn and whether you want a group session in Salinas or online. Watch <a href="https://www.instagram.com/montereybay.ai/">@montereybay.ai</a> for upcoming dates.</p>
+<p>For the full picture, including how we compare with other options around the bay, see <a href="/ai-training-monterey-bay/">AI training in Monterey Bay</a>.</p>
+<div class="actions"><a class="btn btn-primary" href="/ai-training-monterey-bay/">AI training in Monterey Bay</a><a class="btn btn-ghost" href="/workshops/">Workshops</a></div>
+</div>
+<div class="pol pop" style="position:absolute;z-index:4;width:140px;background:#fff;padding:9px 9px 34px;rotate:-5deg;box-shadow:0 8px 18px rgba(10,26,47,.18),0 1px 2px rgba(10,26,47,.2);left:2%;top:40px"><div style="background:#EAF3FD;aspect-ratio:1/1;display:flex;align-items:center;justify-content:center;overflow:hidden"><svg aria-hidden="true" class="draw" data-sk="sailboat" fill="none" stroke="#0A1A2F" stroke-linecap="round" stroke-linejoin="round" style="overflow:visible;width:84%;height:84%" viewBox="0 0 104 96"><g opacity=".9" stroke="none" transform="translate(2.5 2.0)"><path d="M14 70 h76 l-12 14 h-52 z" fill="none"></path><path d="M52 70 V10"></path><path d="M50 14 L50 64 L18 64 Z" fill="#A9CFF7"></path><path d="M56 22 L56 64 L84 64 Z" fill="none"></path><path d="M4 90 q10 -6 20 0 t20 0 t20 0 t20 0 t20 0"></path></g><g filter="url(#rgh1)"><path d="M14 70 h76 l-12 14 h-52 z" fill="#FFFFFF" pathLength="1"></path><path d="M52 70 V10" pathLength="1"></path><path d="M50 14 L50 64 L18 64 Z" fill="#FFFFFF" pathLength="1"></path><path d="M56 22 L56 64 L84 64 Z" fill="#FFFFFF" pathLength="1"></path><path d="M4 90 q10 -6 20 0 t20 0 t20 0 t20 0 t20 0" pathLength="1" stroke="#A9CFF7"></path></g><g filter="url(#rgh2)" opacity=".38" transform="translate(1.2 -0.8)"><path d="M14 70 h76 l-12 14 h-52 z" fill="none" pathLength="1"></path><path d="M52 70 V10" pathLength="1"></path><path d="M50 14 L50 64 L18 64 Z" fill="none" pathLength="1"></path><path d="M56 22 L56 64 L84 64 Z" fill="none" pathLength="1"></path><path d="M4 90 q10 -6 20 0 t20 0 t20 0 t20 0 t20 0" pathLength="1" stroke="#A9CFF7"></path></g></svg></div><div style="position:absolute;left:0;right:0;bottom:6px;text-align:center;font:600 21px Caveat,cursive;color:#0A1A2F">out on the bay</div><span aria-hidden="true" class="tape" style="position:absolute;z-index:5;width:80px;height:26px;background:radial-gradient(#ffffff 24%, transparent 26%) 0 0/9px 9px, rgba(169,207,247,.75);rotate:-6deg;clip-path:polygon(0 6%,4% 0,8% 8%,12% 0,100% 0,96% 8%,100% 16%,97% 30%,100% 48%,96% 64%,100% 80%,97% 92%,100% 100%,0 100%,4% 88%,0 72%,3% 56%,0 40%,4% 24%);pointer-events:none;left:50%;top:-14px;margin-left:-40px"></span></div><svg aria-hidden="true" class="draw sb stk" data-sk="kite" fill="none" stroke="#0A1A2F" stroke-linecap="round" stroke-linejoin="round" style="overflow:visible;position:absolute;z-index:4;width:96px;height:auto;pointer-events:none;left:2%;bottom:30px" viewBox="0 0 100 120"><g opacity=".9" stroke="none" transform="translate(2.5 2.0)"><path d="M50 6 L82 40 L50 76 L18 40 Z" fill="#A9CFF7"></path><path d="M50 6 V76 M18 40 H82"></path><path d="M50 76 C 40 90, 60 96, 50 110 M44 92 l-8 -2 M56 102 l8 -2"></path></g><g filter="url(#rgh1)"><path d="M50 6 L82 40 L50 76 L18 40 Z" fill="#FFFFFF" pathLength="1"></path><path d="M50 6 V76 M18 40 H82" pathLength="1"></path><path d="M50 76 C 40 90, 60 96, 50 110 M44 92 l-8 -2 M56 102 l8 -2" pathLength="1" stroke="#9A8CFF"></path></g><g filter="url(#rgh2)" opacity=".38" transform="translate(1.2 -0.8)"><path d="M50 6 L82 40 L50 76 L18 40 Z" fill="none" pathLength="1"></path><path d="M50 6 V76 M18 40 H82" pathLength="1"></path><path d="M50 76 C 40 90, 60 96, 50 110 M44 92 l-8 -2 M56 102 l8 -2" pathLength="1" stroke="#9A8CFF"></path></g></svg></section>
 </main>
-<footer class="site-footer">
-  <div class="wrap">
-    <div class="foot-grid">
-      <div class="foot-brand">
-        <a class="brand" href="/" aria-label="Monterey Bay AI home"><img src="/assets/otter-48.png" srcset="/assets/otter-96.png 2x, /assets/otter-128.png 3x" width="36" height="36" alt=""><span class="wordmark">montereybay<b>.ai</b></span></a>
-        <p style="margin-top:14px"><strong>Human Again.</strong><br>We use AI to speed up, so we can slow down.</p>
-        <p><a href="mailto:info@montereybay.ai">info@montereybay.ai</a><br><a href="tel:+18319177749">(831) 917-7749</a></p>
-        <p><a href="https://www.instagram.com/montereybay.ai/" rel="me">Instagram @montereybay.ai</a><br><a href="https://www.youtube.com/@MontereyBayAI" rel="me">YouTube @MontereyBayAI</a></p>
-      </div>
-      <div>
-        <h2>Learn</h2>
-        <ul>
-          <li><a href="/ai-training-monterey-bay/">AI training in Monterey Bay</a></li>
-          <li><a href="/workshops/">Workshops</a></li>
-          <li><a href="/certifications/">Certifications</a></li>
-          <li><a href="/curriculum/">Curriculum</a></li>
-          <li><a href="/classes/">Human Again classes</a></li>
-        </ul>
-      </div>
-      <div>
-        <h2>Programs</h2>
-        <ul>
-          <li><a href="/events/chatgpt-and-chill/">ChatGPT and Chill</a></li>
-          <li><a href="/stamp/">Ethical AI Stamp</a></li>
-          <li><a href="/tech-equity/">Tech equity</a></li>
-          <li><a href="/open-source/">Open source</a></li>
-          <li><a href="/acceptable-use-policy/">AI acceptable use</a></li>
-          <li><a href="/ai-security/">AI security</a></li>
-        </ul>
-      </div>
-      <div>
-        <h2>Towns</h2>
-        <ul>
-          <li><a href="/ai-training/monterey/">Monterey</a></li>
-          <li><a href="/ai-training/salinas/">Salinas</a></li>
-          <li><a href="/ai-training/santa-cruz/">Santa Cruz</a></li>
-          <li><a href="/ai-training/carmel/">Carmel</a></li>
-          <li>Pacific Grove, Seaside, Marina</li>
-          <li>Online, nationwide</li>
-        </ul>
-      </div>
-    </div>
-    <div class="foot-legal">
-      <p>Monterey Bay AI Nonprofit Corporation is an independent 501(c)(3) nonprofit at montereybay.ai. EIN 41-4286173.</p>
-      <p>&copy; 2026 Monterey Bay AI Nonprofit Corporation. <a href="/about/">About</a> &middot; <a href="/contact/">Contact</a> &middot; <a href="/journal/">Journal</a></p>
-    </div>
-  </div>
-</footer>
-</body>
+<footer class="site-footer" style="position:relative">
+<div class="wrap" style="position:relative">
+<div class="foot-grid">
+<div class="foot-brand">
+<a aria-label="Monterey Bay AI home" class="brand" href="/"><img alt="" height="36" src="/assets/otter-48.png" srcset="/assets/otter-96.png 2x, /assets/otter-128.png 3x" width="36"/><span class="wordmark">montereybay<b>.ai</b></span></a>
+<p style="margin-top:14px"><strong>Human Again.</strong><br/>We use AI to speed up, so we can slow down.</p>
+<p><a href="mailto:info@montereybay.ai">info@montereybay.ai</a><br/><a href="tel:+18319177749">(831) 917-7749</a></p>
+<p><a href="https://www.instagram.com/montereybay.ai/" rel="me">Instagram @montereybay.ai</a><br/><a href="https://www.youtube.com/@MontereyBayAI" rel="me">YouTube @MontereyBayAI</a></p>
+</div>
+<div>
+<h2>Learn</h2>
+<ul>
+<li><a href="/ai-training-monterey-bay/">AI training in Monterey Bay</a></li>
+<li><a href="/workshops/">Workshops</a></li>
+<li><a href="/certifications/">Certifications</a></li>
+<li><a href="/curriculum/">Curriculum</a></li>
+<li><a href="/classes/">Human Again classes</a></li>
+</ul>
+</div>
+<div>
+<h2>Programs</h2>
+<ul>
+<li><a href="/events/chatgpt-and-chill/">ChatGPT and Chill</a></li>
+<li><a href="/stamp/">Ethical AI Stamp</a></li>
+<li><a href="/tech-equity/">Tech equity</a></li>
+<li><a href="/open-source/">Open source</a></li>
+<li><a href="/acceptable-use-policy/">AI acceptable use</a></li>
+<li><a href="/ai-security/">AI security</a></li>
+</ul>
+</div>
+<div>
+<h2>Towns</h2>
+<ul>
+<li><a href="/ai-training/monterey/">Monterey</a></li>
+<li><a href="/ai-training/salinas/">Salinas</a></li>
+<li><a href="/ai-training/santa-cruz/">Santa Cruz</a></li>
+<li><a href="/ai-training/carmel/">Carmel</a></li>
+<li>Pacific Grove, Seaside, Marina</li>
+<li>Online, nationwide</li>
+</ul>
+</div>
+</div>
+<div class="foot-legal">
+<p>Monterey Bay AI Nonprofit Corporation is an independent 501(c)(3) nonprofit at montereybay.ai. EIN 41-4286173.</p>
+<p>© 2026 Monterey Bay AI Nonprofit Corporation. <a href="/about/">About</a> · <a href="/contact/">Contact</a> · <a href="/journal/">Journal</a></p>
+</div>
+</div>
+<div aria-hidden="true" class="torn tornin" style="position:absolute;left:-2%;width:104%;top:-14px;height:30px;background:#A9CFF7;clip-path:polygon(0.0% 1px,2.5% 0px,5.0% 5px,7.5% 0px,10.0% 5px,12.5% 3px,15.0% 0px,17.5% 0px,20.0% 4px,22.5% 7px,25.0% 7px,27.5% 5px,30.0% 7px,32.5% 6px,35.0% 6px,37.5% 5px,40.0% 5px,42.5% 5px,45.0% 5px,47.5% 2px,50.0% 2px,52.5% 3px,55.0% 4px,57.5% 4px,60.0% 7px,62.5% 8px,65.0% 7px,67.5% 3px,70.0% 4px,72.5% 3px,75.0% 2px,77.5% 3px,80.0% 5px,82.5% 3px,85.0% 2px,87.5% 1px,90.0% 3px,92.5% 7px,95.0% 3px,97.5% 7px,100.0% 4px,100.0% calc(100% - 7px),97.5% calc(100% - 4px),95.0% calc(100% - 5px),92.5% calc(100% - 7px),90.0% calc(100% - 4px),87.5% calc(100% - 2px),85.0% calc(100% - 1px),82.5% calc(100% - 3px),80.0% calc(100% - 7px),77.5% calc(100% - 6px),75.0% calc(100% - 4px),72.5% calc(100% - 6px),70.0% calc(100% - 2px),67.5% calc(100% - 4px),65.0% calc(100% - 3px),62.5% calc(100% - 5px),60.0% calc(100% - 3px),57.5% calc(100% - 3px),55.0% calc(100% - 5px),52.5% calc(100% - 6px),50.0% calc(100% - 5px),47.5% calc(100% - 1px),45.0% calc(100% - 1px),42.5% calc(100% - 3px),40.0% calc(100% - 3px),37.5% calc(100% - 1px),35.0% calc(100% - 4px),32.5% calc(100% - 8px),30.0% calc(100% - 7px),27.5% calc(100% - 1px),25.0% calc(100% - 4px),22.5% calc(100% - 1px),20.0% calc(100% - 2px),17.5% calc(100% - 2px),15.0% calc(100% - 6px),12.5% calc(100% - 2px),10.0% calc(100% - 3px),7.5% calc(100% - 3px),5.0% calc(100% - 1px),2.5% calc(100% - 5px),0.0% calc(100% - 6px));z-index:2;pointer-events:none"></div></footer>
+<div aria-hidden="true" class="prog" style="position:fixed;left:0;right:0;bottom:0;height:44px;z-index:20;pointer-events:none"><svg preserveAspectRatio="none" style="position:absolute;left:0;bottom:0;width:100%;height:18px;overflow:hidden" viewBox="0 0 1440 20"><g class="tide"><path d="M-20 12 q30 -10 60 0 t60 0 t60 0 t60 0 t60 0 t60 0 t60 0 t60 0 t60 0 t60 0 t60 0 t60 0 t60 0 t60 0 t60 0 t60 0 t60 0 t60 0 t60 0 t60 0 t60 0 t60 0 t60 0 t60 0 t60 0 t60 0 t60 0" fill="none" stroke="#A9CFF7" stroke-width="3"></path></g></svg><div class="swim" style="position:absolute;bottom:2px;left:0;width:120px"><svg aria-hidden="true" class="" data-sk="otter_gpu" fill="none" stroke="#0A1A2F" stroke-linecap="round" stroke-linejoin="round" style="overflow:visible;width:120px;height:auto" viewBox="0 0 170 100"><g opacity=".9" stroke="none" transform="translate(3.8 3.0)"><path d="M46 66 C 58 50, 116 48, 140 60 C 150 66, 148 74, 138 76 C 112 82, 60 82, 48 76 Z" fill="none"></path><path d="M140 64 C 152 60, 160 64, 165 71 C 156 73, 148 73, 142 70 Z" fill="none"></path><circle cx="38" cy="60" fill="none" r="16"></circle><circle cx="29" cy="47" fill="none" r="4"></circle><circle cx="47" cy="46" fill="none" r="4"></circle><path d="M30 58 q3 -3 6 0 M40 58 q3 -3 6 0"></path><ellipse cx="38" cy="65" fill="none" rx="3" ry="2.2"></ellipse><path d="M34 69 q4 3 8 0"></path><path d="M62 62 C 60 54, 64 48, 70 45 M120 62 C 122 54, 118 48, 112 45"></path><rect fill="none" height="26" rx="2" width="66" x="62" y="16"></rect><circle cx="81" cy="29" fill="#A9CFF7" r="9"></circle><circle cx="108" cy="29" fill="#A9CFF7" r="9"></circle><path d="M81 21 C 84 25, 84 33, 81 37 M73 29 C 77 26, 85 26, 89 29 M108 21 C 111 25, 111 33, 108 37 M100 29 C 104 26, 112 26, 116 29"></path><circle cx="81" cy="29" fill="none" r="2.4"></circle><circle cx="108" cy="29" fill="none" r="2.4"></circle><rect fill="none" height="36" rx="1" width="6" x="128" y="11"></rect><path d="M131 16 v8"></path><rect fill="#A9CFF7" height="6" width="34" x="74" y="42"></rect><path d="M79 42 v6 M85 42 v6 M91 42 v6 M97 42 v6 M103 42 v6"></path><ellipse cx="70" cy="44" fill="none" rx="5" ry="4"></ellipse><ellipse cx="112" cy="44" fill="none" rx="5" ry="4"></ellipse><path d="M88 3 C 84 0.5, 79.5 3.5, 79.5 7.5 C 79.5 11.5, 84 13.5, 88 11.5 L88 8 L84.5 8 M92 13 V2 C 98 1.5, 98.5 7.5, 92 7.5 M102 2 V9 C 102 13.5, 108 13.5, 108 9 V2"></path><path d="M2 90 q10 -7 20 0 t20 0 t20 0 t20 0 t20 0 t20 0 t20 0 t20 0"></path></g><g filter="url(#rgh1)"><path d="M46 66 C 58 50, 116 48, 140 60 C 150 66, 148 74, 138 76 C 112 82, 60 82, 48 76 Z" fill="#FFFFFF" pathLength="1"></path><path d="M140 64 C 152 60, 160 64, 165 71 C 156 73, 148 73, 142 70 Z" fill="#FFFFFF" pathLength="1"></path><circle cx="38" cy="60" fill="#FFFFFF" pathLength="1" r="16"></circle><circle cx="29" cy="47" fill="#FFFFFF" pathLength="1" r="4"></circle><circle cx="47" cy="46" fill="#FFFFFF" pathLength="1" r="4"></circle><path d="M30 58 q3 -3 6 0 M40 58 q3 -3 6 0" pathLength="1"></path><ellipse cx="38" cy="65" fill="#0A1A2F" pathLength="1" rx="3" ry="2.2"></ellipse><path d="M34 69 q4 3 8 0" pathLength="1"></path><path d="M62 62 C 60 54, 64 48, 70 45 M120 62 C 122 54, 118 48, 112 45" pathLength="1"></path><rect fill="#FFFFFF" height="26" pathLength="1" rx="2" width="66" x="62" y="16"></rect><circle cx="81" cy="29" fill="#FFFFFF" pathLength="1" r="9"></circle><circle cx="108" cy="29" fill="#FFFFFF" pathLength="1" r="9"></circle><path d="M81 21 C 84 25, 84 33, 81 37 M73 29 C 77 26, 85 26, 89 29 M108 21 C 111 25, 111 33, 108 37 M100 29 C 104 26, 112 26, 116 29" pathLength="1"></path><circle cx="81" cy="29" fill="#FFFFFF" pathLength="1" r="2.4"></circle><circle cx="108" cy="29" fill="#FFFFFF" pathLength="1" r="2.4"></circle><rect fill="#FFFFFF" height="36" pathLength="1" rx="1" width="6" x="128" y="11"></rect><path d="M131 16 v8" pathLength="1"></path><rect fill="#FFFFFF" height="6" pathLength="1" width="34" x="74" y="42"></rect><path d="M79 42 v6 M85 42 v6 M91 42 v6 M97 42 v6 M103 42 v6" pathLength="1"></path><ellipse cx="70" cy="44" fill="#FFFFFF" pathLength="1" rx="5" ry="4"></ellipse><ellipse cx="112" cy="44" fill="#FFFFFF" pathLength="1" rx="5" ry="4"></ellipse><path d="M88 3 C 84 0.5, 79.5 3.5, 79.5 7.5 C 79.5 11.5, 84 13.5, 88 11.5 L88 8 L84.5 8 M92 13 V2 C 98 1.5, 98.5 7.5, 92 7.5 M102 2 V9 C 102 13.5, 108 13.5, 108 9 V2" pathLength="1" stroke="#9A8CFF"></path><path d="M2 90 q10 -7 20 0 t20 0 t20 0 t20 0 t20 0 t20 0 t20 0 t20 0" pathLength="1" stroke="#A9CFF7"></path></g><g filter="url(#rgh2)" opacity=".38" transform="translate(1.2 -0.8)"><path d="M46 66 C 58 50, 116 48, 140 60 C 150 66, 148 74, 138 76 C 112 82, 60 82, 48 76 Z" fill="none" pathLength="1"></path><path d="M140 64 C 152 60, 160 64, 165 71 C 156 73, 148 73, 142 70 Z" fill="none" pathLength="1"></path><circle cx="38" cy="60" fill="none" pathLength="1" r="16"></circle><circle cx="29" cy="47" fill="none" pathLength="1" r="4"></circle><circle cx="47" cy="46" fill="none" pathLength="1" r="4"></circle><path d="M30 58 q3 -3 6 0 M40 58 q3 -3 6 0" pathLength="1"></path><ellipse cx="38" cy="65" fill="#0A1A2F" pathLength="1" rx="3" ry="2.2"></ellipse><path d="M34 69 q4 3 8 0" pathLength="1"></path><path d="M62 62 C 60 54, 64 48, 70 45 M120 62 C 122 54, 118 48, 112 45" pathLength="1"></path><rect fill="none" height="26" pathLength="1" rx="2" width="66" x="62" y="16"></rect><circle cx="81" cy="29" fill="none" pathLength="1" r="9"></circle><circle cx="108" cy="29" fill="none" pathLength="1" r="9"></circle><path d="M81 21 C 84 25, 84 33, 81 37 M73 29 C 77 26, 85 26, 89 29 M108 21 C 111 25, 111 33, 108 37 M100 29 C 104 26, 112 26, 116 29" pathLength="1"></path><circle cx="81" cy="29" fill="none" pathLength="1" r="2.4"></circle><circle cx="108" cy="29" fill="none" pathLength="1" r="2.4"></circle><rect fill="none" height="36" pathLength="1" rx="1" width="6" x="128" y="11"></rect><path d="M131 16 v8" pathLength="1"></path><rect fill="none" height="6" pathLength="1" width="34" x="74" y="42"></rect><path d="M79 42 v6 M85 42 v6 M91 42 v6 M97 42 v6 M103 42 v6" pathLength="1"></path><ellipse cx="70" cy="44" fill="none" pathLength="1" rx="5" ry="4"></ellipse><ellipse cx="112" cy="44" fill="none" pathLength="1" rx="5" ry="4"></ellipse><path d="M88 3 C 84 0.5, 79.5 3.5, 79.5 7.5 C 79.5 11.5, 84 13.5, 88 11.5 L88 8 L84.5 8 M92 13 V2 C 98 1.5, 98.5 7.5, 92 7.5 M102 2 V9 C 102 13.5, 108 13.5, 108 9 V2" pathLength="1" stroke="#9A8CFF"></path><path d="M2 90 q10 -7 20 0 t20 0 t20 0 t20 0 t20 0 t20 0 t20 0 t20 0" pathLength="1" stroke="#A9CFF7"></path></g></svg></div></div></body>
 </html>
