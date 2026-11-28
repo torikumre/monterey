@@ -28,6 +28,13 @@ main,main>section,.wrap,.card,.site-footer{isolation:isolate}
 .tori-signoff{grid-column:1/-1;text-align:center;margin-top:18px!important;rotate:-2deg}
 @media (max-width:560px){.tori-strip>div{margin-top:6px!important}.tori-strip>div:nth-child(odd){rotate:-2deg!important}.tori-strip>div:nth-child(even){rotate:2deg!important}}
 html,body{overflow-x:clip}
+.js-draw .draw path:not([stroke-dasharray]),.js-draw .draw circle:not([stroke-dasharray]),.js-draw .draw ellipse,.js-draw .draw rect:not([stroke-dasharray]){animation:none;stroke-dasharray:0 1;stroke-opacity:0}
+.js-draw .draw.is-in path:not([stroke-dasharray]),.js-draw .draw.is-in circle:not([stroke-dasharray]),.js-draw .draw.is-in ellipse,.js-draw .draw.is-in rect:not([stroke-dasharray]){animation:mbdraw 2.2s ease-out both}
+.js-draw .hw:not(.is-in),.js-draw .pop:not(.is-in),.js-draw .tape:not(.is-in){animation:none;opacity:0}
+.js-draw .hw.is-in{animation:mbin 1.1s ease-out both}
+.js-draw .pop.is-in{animation:mbpop .8s cubic-bezier(.2,.9,.3,1.3) both}
+.js-draw .tape.is-in{animation:mbtape .5s ease-out .2s both}
+.js-draw .tornin:not(.is-in){animation:none;translate:-100% 0}.js-draw .tornin.is-in{animation:mbtorn .8s ease-out both}
 @media (max-width:1000px){.tori-wrap,.wrap:has(> .tori-photo){grid-template-columns:1fr}.tori-photo{width:280px;margin:32px auto 0}.tori-strip{grid-template-columns:1fr 1fr}}
 @media (max-width:560px){.tori-strip{grid-template-columns:1fr}}
 @media (max-width:1180px){.hero .hd,.page-head .hd,.dark .hd{display:block!important;position:static!important;width:min(300px,78%)!important;height:auto!important;margin:28px auto 0}.page-head .hd{width:min(200px,55%)!important}.swim{width:64px!important}.swim svg{width:64px!important}}
